@@ -40,3 +40,8 @@ desafio4/gloveembedding.pkl
 desafio4/fasttext_es.vec.gz
 desafio4/fasttext_es_vocab.pkl
 desafio4/*.keras
+
+# Limpieza
+.env
+*.zip
+desafio2/desafio2/
